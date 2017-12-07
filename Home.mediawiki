@@ -1,0 +1,2 @@
+Welcome to the VanillaEX wiki!
+VanillaEX is a data pack for Minecraft that adds various machines to make the game more automated, such as the [[Grinder]] which adds the ability to get 2 materials per ore.
