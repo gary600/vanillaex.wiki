@@ -1,0 +1,2 @@
+The Grinder is a machine added by VanillaEX which allows you to process an ore to get twice as much of its resource.
+It is built by dropping a diamond block on top of a furnace. The grinder will operate as long as the furnace is lit.
